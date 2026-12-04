@@ -1,0 +1,1 @@
+This folder contains the built output assets for the worker "sorare-insights" generated at 2026-12-01T21:46:14.967Z.
